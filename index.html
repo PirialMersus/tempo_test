@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive 3D CV</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <div id="intro">
+        <h1>Interactive 3D CV</h1>
+        <p>Click on a floating card to read a section. Drag to orbit, scroll to zoom.</p>
+      </div>
+      <div id="panel" class="hidden">
+        <button id="close" aria-label="Close">×</button>
+        <h2 id="panel-title"></h2>
+        <div id="panel-body"></div>
+      </div>
+    </div>
+    <canvas id="scene"></canvas>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
